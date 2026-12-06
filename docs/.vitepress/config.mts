@@ -1,10 +1,13 @@
 import { defineConfig } from 'vitepress'
 
+const base = `${(process.env.PAGES_BASE_PATH ?? '').replace(/\/$/, '')}/`
+
 export default defineConfig({
+  base,
   lang: 'zh-CN',
   title: 'ConvFusion 使用手册',
   description: 'ConvFusion for Codex 的安装、工作区、研究流程、工作台与 GPU 主机使用指南',
-  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/convfusion.svg' }]],
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}convfusion.svg` }]],
   themeConfig: {
     logo: '/convfusion.svg',
     nav: [
