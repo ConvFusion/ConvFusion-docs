@@ -1,5 +1,7 @@
 # ConvFusion 使用手册
 
+**[在线阅读 ConvFusion 使用手册](https://convfusion.github.io/ConvFusion-docs/)**
+
 当前手册覆盖 ConvFusion for Codex `0.7.5-codex.12`。入口位于 [docs/codex/index.md](docs/codex/index.md)。
 
 ## 本地预览
